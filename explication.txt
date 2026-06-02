@@ -1,0 +1,44 @@
+Pour cartographier les différences interculturelles en entreprise ou en gestion de projet, l'association de ces trois outils offre une approche complète : elle combine la culture nationale (Hofstede), la personnalité individuelle (OCEAN) et les comportements professionnels (Carte des styles culturels).
+Voici comment chacun de ces modèles structure et cartographie les différences :
+## 1. Le Modèle des Dimensions Culturelles de Hofstede
+Ce modèle macro-analytique cartographie les cultures nationales à travers 6 dimensions clés notées de 0 à 100 :
+
+* Distance hiérarchique : Degré d'acceptation des inégalités de pouvoir.
+* Individualisme vs Collectivisme : Priorité donnée au "Je" ou au "Nous".
+* Masculinité vs Féminité : Compétition et performance vs consensus et qualité de vie.
+* Contrôle de l'incertitude : Niveau de tolérance face à l'inconnu et besoin de règles.
+* Orientation à long terme : Vision prospective et persévérance vs respect des traditions.
+* Indulgence vs Indulgence modérée : Degré de liberté accordé aux désirs et aux plaisirs.
+
+## 2. L'Outil Big Five (OCEAN)
+Ce modèle micro-analytique cartographie la personnalité individuelle, indépendamment de la culture, selon 5 grands traits :
+
+* Ouverture à l'expérience (Curiosité vs Routine)
+* Conscienciosité (Organisation vs Spontanéité)
+* Extraversion (Énergie sociale vs Introversion)
+* Agréabilité (Empathie vs Esprit de compétition)
+* Névrosisme / Stabilité émotionnelle (Sensibilité au stress vs Calme)
+
+## 3. La Carte des Styles Culturels (The Culture Map d'Erin Meyer)
+Ce modèle méso-analytique est le plus opérationnel pour le management. Il cartographie les comportements professionnels sur 8 axes comportementaux linéaires :
+
+* Communiquer : Explicite (low-context) vs Implicite (high-context).
+* Évaluer : Feedback négatif direct vs Feedback négatif indirect.
+* Persuader : Approche conceptuelle (principes d'abord) vs Approche holistique (applications d'abord).
+* Diriger : Management égalitaire vs Management hiérarchique.
+* Décider : Décision par consensus vs Décision top-down.
+* Faire confiance : Confiance liée aux tâches (business d'abord) vs Confiance liée aux relations (cœur d'abord).
+* Désaccorder : Confrontation directe vs Évitement de la confrontation.
+* Planifier : Temps linéaire (ponctualité) vs Temps flexible (adaptabilité).
+
+------------------------------
+## Comment les articuler ensemble ?
+Pour éviter les stéréotypes (penser qu'un individu réagit exactement comme la moyenne de son pays), les professionnels de l'Intelligence Interculturelle croisent ces données :
+
+   1. Le pays (Hofstede) : Donne le cadre de référence et les normes invisibles de l'enfance.
+   2. L'individu (OCEAN) : Explique les variations de comportement au sein d'un même groupe.
+   3. Le terrain (Erin Meyer) : Permet de tracer une ligne comparative entre deux pays (ex. France vs Japon) pour anticiper précisément les points de friction en réunion ou en négociation.
+
+
+
+
